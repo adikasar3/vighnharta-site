@@ -199,7 +199,7 @@ input::placeholder,textarea::placeholder{color:#a69fbd}
 .site-footer .wm{position:absolute;right:-20px;bottom:-40px;font:400 260px/1 'Tiro Devanagari Hindi',serif;color:rgba(231,201,130,.06);white-space:nowrap;pointer-events:none}
 .site-footer .wrap{padding-top:88px;padding-bottom:40px;display:flex;flex-direction:column;gap:56px}
 .fgrid{display:grid;gap:48px;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}
-.fgrid h4{margin:0 0 12px;font:600 14px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.site-footer .fgrid h2{margin:0 0 12px;font:600 14px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
 .fgrid a,.fgrid span{display:block;padding:8px 0;color:#d9d2ea;text-decoration:none;font-size:17px}
 .fgrid a:hover{color:var(--gold)}
 .fgrid .tagline{font:italic 400 24px/1.4 var(--serif);color:var(--gold);margin:16px 0}
