@@ -16,7 +16,7 @@
 /img/*
   Cache-Control: public, max-age=2592000
 
-# keep the pages.dev addresses out of search so only vignaharta.org gets indexed
+# keep the pages.dev addresses out of search so only vighnharta.org gets indexed
 https://:project.pages.dev/*
   X-Robots-Tag: noindex
 https://:version.:project.pages.dev/*

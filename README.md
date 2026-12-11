@@ -1,4 +1,4 @@
-# Vighnharta website (vignaharta.org)
+# Vighnharta website (vighnharta.org)
 
 Plain static site: HTML, CSS and a little JavaScript. No build step, no npm dependencies. The booking form is handled by one Cloudflare Pages Function.
 
@@ -39,7 +39,7 @@ Set these environment variables in the Cloudflare Pages project (Settings > Vari
 |----------|------------|
 | `RESEND_API_KEY` | API key from Resend (store it as a secret) |
 | `CONTACT_TO` | email address that receives the bookings |
-| `CONTACT_FROM` | sender, on a domain verified in Resend, e.g. `Vighnharta <bookings@vignaharta.org>` |
+| `CONTACT_FROM` | sender, on a domain verified in Resend, e.g. `Vighnharta <bookings@vighnharta.org>` |
 
 If any of them is missing, the function returns an error and the form tells the visitor something went wrong, so no booking gets silently lost.
 
@@ -51,9 +51,9 @@ If the service options in the form change, update the `SERVICES` list at the top
 1. Cloudflare dashboard > Workers & Pages > Create > Pages > Connect to Git, and pick this repo.
 2. Build command: leave empty. Build output directory: `/`.
 3. Add the environment variables above.
-4. Custom domains: add `vignaharta.org`, and `www.vignaharta.org` redirecting to it.
+4. Custom domains: add `vighnharta.org`, and `www.vighnharta.org` redirecting to it.
 
-`_headers` already sets `noindex` on the `*.pages.dev` addresses so only vignaharta.org shows up in search.
+`_headers` already sets `noindex` on the `*.pages.dev` addresses so only vighnharta.org shows up in search.
 
 Images under `/img` are cached for 30 days. If you replace one, give it a new file name.
 

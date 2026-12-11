@@ -2,7 +2,7 @@
 // env vars (set in the Pages project settings, or .dev.vars locally):
 //   RESEND_API_KEY  key from resend.com
 //   CONTACT_TO      where bookings get sent
-//   CONTACT_FROM    sender on a domain verified in Resend, e.g. "Vighnharta <bookings@vignaharta.org>"
+//   CONTACT_FROM    sender on a domain verified in Resend, e.g. "Vighnharta <bookings@vighnharta.org>"
 
 // keep in sync with the <select> options in contact.html
 const SERVICES = [
