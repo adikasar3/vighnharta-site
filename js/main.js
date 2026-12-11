@@ -77,7 +77,11 @@ function onScroll() {
 }
 window.addEventListener('scroll', onScroll, { passive: true });
 onScroll();
-toTop && toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+// behavior: 'smooth' in js ignores the css reduced motion rule, so check it here too
+toTop && toTop.addEventListener('click', () => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+});
 
 // ---------- WhatsApp button ----------
 // Set your number: digits only, with country code, e.g. '14255550123'. While it is empty the WhatsApp buttons stay hidden.
