@@ -293,3 +293,14 @@ html:lang(hi) .eyebrow,html:lang(mr) .eyebrow{font-size:17px}
 /* planet menu: smaller, shifted left on desktop */
 .orrery{width:min(500px,100%)}
 @media (min-width:900px){.orrery{margin:0 auto 0 0}}
+
+/* home hero: keep the planets off Ganesha. --edge is about where the visible part of the image starts
+   (116vh tall at 2:3, poking 3vw off the right, and its left fifth is mostly empty smoke).
+   centred if it fits, otherwise slide left, and only shrink once it's against the left edge */
+@media (min-width:1080px){
+  body[data-page="index"] .hero{--edge:calc(103vw - 62vh);margin-left:max(0px,min((100vw - var(--wrap)) / 2,var(--edge) - var(--wrap)));margin-right:0;max-width:max(600px,min(var(--wrap),var(--edge)))}
+}
+/* on laptop widths that squeeze the hero, keep the planets beside the text (just smaller) instead of dropping below it */
+@media (min-width:1360px){
+  body[data-page="index"] .hero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:start}
+}
