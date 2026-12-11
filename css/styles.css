@@ -3,9 +3,13 @@
   --ink:#0b0920; --night:#14113a; --deep:#070615; --ivory:#f6efe0; --mist:#bdb6d3; --text:#e2dcf0;
   --gold:#e7c982; --gold-hi:#f6dca0; --on-gold:#1a1233; --line:rgba(231,201,130,.28);
   --accent:#e7c982;
-  --serif:'Newsreader',Georgia,serif; --sans:'Mukta',system-ui,sans-serif;
+  --serif:'Newsreader','Newsreader Fallback',Georgia,serif; --sans:'Mukta','Mukta Fallback',system-ui,sans-serif;
   --wrap:1240px; --pad:clamp(20px,4vw,48px);
 }
+/* fallbacks sized to match the web fonts (measured), so text doesn't re-wrap and jump when they load */
+@font-face{font-family:'Newsreader Fallback';src:local('Georgia');size-adjust:103.15%;ascent-override:71.7%;descent-override:25.2%;line-gap-override:0%}
+@font-face{font-family:'Newsreader Fallback';font-style:italic;src:local('Georgia Italic'),local('Georgia-Italic');size-adjust:91.11%;ascent-override:81.2%;descent-override:28.5%;line-gap-override:0%}
+@font-face{font-family:'Mukta Fallback';src:local('Arial'),local('ArialMT');size-adjust:92.71%;ascent-override:121.9%;descent-override:57.2%;line-gap-override:0%}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--ink);color:var(--ivory);font-family:var(--sans);font-size:18px;line-height:1.75}
