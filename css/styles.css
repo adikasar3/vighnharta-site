@@ -12,6 +12,7 @@ body{margin:0;background:var(--ink);color:var(--ivory);font-family:var(--sans);f
 img,svg{max-width:100%}
 a{color:var(--gold)} a:hover{color:#fff}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+::selection{background:var(--gold);color:var(--on-gold)}
 .skip{position:absolute;left:-999px;top:8px;background:var(--gold);color:var(--on-gold);padding:10px 16px;border-radius:8px;z-index:100}
 .skip:focus{left:8px}
 
@@ -48,6 +49,7 @@ p{margin:0}
 .btn-line:hover{background:rgba(231,201,130,.14);color:#fff}
 .btn-sm{min-height:46px;padding:0 24px;font-size:16px}
 .btns{display:flex;flex-wrap:wrap;gap:16px}
+.btn:active,.pill:active,.filter button:active{transform:translateY(1px)}
 
 /* header */
 .site-header{position:sticky;top:0;z-index:30;transition:background .25s,box-shadow .25s,backdrop-filter .25s}
@@ -148,6 +150,8 @@ html{scroll-padding-top:96px}
 .chips a:hover{border-color:var(--gold);color:#fff}
 .filter{display:flex;flex-wrap:wrap;gap:12px}
 .filter button{min-height:48px;padding:0 24px;border-radius:999px;border:1px solid rgba(231,201,130,.4);background:transparent;color:var(--ivory);font:400 17px var(--sans);cursor:pointer}
+.filter button{transition:border-color .2s,background .2s}
+@media (hover:hover){.filter button:hover{border-color:var(--gold);background:rgba(231,201,130,.1)}}
 .filter button[aria-pressed="true"]{background:var(--gold);color:var(--on-gold);border-color:var(--gold)}
 .shelf-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;margin-bottom:48px}
 [hidden]{display:none!important}
