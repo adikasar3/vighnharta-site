@@ -1214,6 +1214,11 @@ const DICT = {
   "यहाँ से शुरू करें",
   "येथून सुरू करा"
  ],
+ // TODO: joined from the "BEGIN HERE" and "Book a reading" lines above, have a native speaker check it
+ "Begin here, book a reading": [
+  "यहाँ से शुरू करें, परामर्श बुक करें",
+  "येथून सुरू करा, सल्लामसलत बुक करा"
+ ],
  "Hover to pause the sky · Click a planet to enter": [
   "आकाश रोकने के लिए ऊपर माउस ले जाएँ · प्रवेश के लिए ग्रह पर क्लिक करें",
   "आकाश थांबवण्यासाठी वर माउस न्या · प्रवेशासाठी ग्रहावर क्लिक करा"
