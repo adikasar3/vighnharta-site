@@ -61,50 +61,34 @@ p{margin:0}
 .site-header.scrolled{background:rgba(11,9,32,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(231,201,130,.22),0 10px 30px rgba(0,0,0,.35)}
 .site-header.scrolled .wrap{padding-block:12px}
 html{scroll-padding-top:96px}
-.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:22px;max-width:1360px}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:28px;padding-block:22px;max-width:none}
 .brand{flex:none;display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ivory)}
 .brand img{display:block;height:48px;width:auto}
 .brand-name{display:flex;flex-direction:column;line-height:1.15}
 .brand-name b{font:600 23px var(--sans);letter-spacing:.14em}
 .brand-name span{font-family:'Tiro Devanagari Hindi',serif;color:var(--gold);font-size:16px}
-.nav{display:flex;align-items:center;gap:6px 30px;margin-left:auto}
+.nav{display:flex;align-items:center;gap:6px 26px;margin-left:auto}
 .nav a.link{color:#d9d2ea;text-decoration:none;font-size:17px;padding:12px 0 8px;border-bottom:1px solid transparent;white-space:nowrap}
 .nav a.link:hover{color:#fff}
 .nav a.link[aria-current="page"]{color:var(--gold);border-color:var(--gold)}
 .nav .lang-menu{display:none}
-.has-sub{position:relative}
-.sub-btn{display:inline-flex;align-items:center;gap:8px;background:none;border:0;border-bottom:1px solid transparent;color:#d9d2ea;font:inherit;font-size:17px;padding:12px 0 8px;cursor:pointer}
-.sub-btn:hover{color:#fff}
-.sub-btn.active{color:var(--gold);border-color:var(--gold)}
-.sub-btn svg{transition:transform .2s}
-.sub-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
-.sub{display:none;position:absolute;top:calc(100% + 12px);left:-18px;min-width:230px;padding:10px;border-radius:16px;background:rgba(20,17,58,.98);border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.45);z-index:50}
-.sub::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
-.sub.open{display:grid}
-@media (hover:hover) and (min-width:1100px){.has-sub:hover .sub{display:grid}}
-.sub a{display:block;padding:10px 14px;border-radius:10px;color:#d9d2ea;text-decoration:none;font-size:17px;white-space:nowrap}
-.sub a:hover,.sub a:focus-visible{background:rgba(231,201,130,.12);color:#fff}
-.sub a[aria-current]{color:var(--gold)}
 .tools{flex:none;display:flex;align-items:center;gap:12px}
 .tools .btn{white-space:nowrap}
 .hdr-phone{position:relative;border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:44px;min-height:44px;border-radius:999px;color:var(--ivory);text-decoration:none;font-size:16px;white-space:nowrap}
 .hdr-phone svg{color:var(--gold);flex:none}
 .hdr-phone span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-@media (min-width:1280px){.hdr-phone{padding:0 16px 0 12px}.hdr-phone span{position:static;width:auto;height:auto;overflow:visible;clip:auto}}
+@media (min-width:1560px){.hdr-phone{padding:0 16px 0 12px}.hdr-phone span{position:static;width:auto;height:auto;overflow:visible;clip:auto}}
 @media (hover:hover){.hdr-phone:hover{color:var(--gold)}}
 .lang-top button{min-height:36px;padding:0 12px;font-size:15px}
 .menu-btn{display:none;min-width:48px;min-height:48px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--ivory);cursor:pointer}
-@media (max-width:1099px){
+@media (max-width:1339px){
   .site-header .wrap{gap:12px}
   .menu-btn{display:inline-flex;align-items:center;justify-content:center}
   .tools{margin-left:auto}
   .tools .lang-top{display:none}
   .nav{display:none;position:absolute;left:var(--pad);right:var(--pad);top:calc(100% - 8px);flex-direction:column;align-items:stretch;gap:0;padding:20px 24px;border-radius:20px;background:rgba(20,17,58,.97);border:1px solid var(--line)}
   .nav.open{display:flex}
-  .nav a.link,.nav .sub a{padding:14px 0;border-radius:0;border-bottom:1px solid rgba(231,201,130,.15);font-size:17px}
-  .sub-btn{display:none}
-  .sub,.sub.open{display:block;position:static;min-width:0;padding:0;border:0;background:none;box-shadow:none}
-  .sub::before{display:none}
+  .nav a.link{padding:14px 0;border-bottom:1px solid rgba(231,201,130,.15)}
   .nav .lang-menu{display:inline-flex;align-self:flex-start;margin-top:18px}
   /* only lock the page while the menu is actually showing */
   body.menu-open{overflow:hidden}

@@ -21,19 +21,6 @@ if (menuBtn && nav) {
   });
 }
 
-// Services dropdown in the header
-const subBtn = document.querySelector('.sub-btn');
-const sub = document.getElementById('sub-services');
-if (subBtn && sub) {
-  const setSub = (open) => { sub.classList.toggle('open', open); subBtn.setAttribute('aria-expanded', String(open)); };
-  subBtn.addEventListener('click', () => setSub(!sub.classList.contains('open')));
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && sub.classList.contains('open')) { setSub(false); subBtn.focus(); }
-  });
-  document.addEventListener('click', (e) => { if (!e.target.closest('.has-sub')) setSub(false); });
-  sub.addEventListener('focusout', (e) => { if (!e.relatedTarget || !e.relatedTarget.closest('.has-sub')) setSub(false); });
-}
-
 // Crystal shelf filter (gems.html)
 const filterBtns = document.querySelectorAll('.filter button');
 const items = document.querySelectorAll('[data-kind]');
