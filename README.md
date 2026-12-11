@@ -1,4 +1,4 @@
-# Vignaharta website (vignaharta.org)
+# Vighnharta website (vignaharta.org)
 
 Plain static site: HTML, CSS and a little JavaScript. No build step, no npm dependencies. The booking form is handled by one Cloudflare Pages Function.
 
@@ -25,7 +25,7 @@ Just looking at the pages? `python3 -m http.server 8000` works too, but the form
 - `js/i18n.js` Hindi and Marathi translations
 - `functions/api/contact.js` booking form handler (`POST /api/contact`)
 - `img/ganesha.webp` background image
-- `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `robots.txt`, `sitemap.xml`
+- `favicon.ico`, `apple-touch-icon.png`, `robots.txt`, `sitemap.xml`
 - `_headers` security and cache headers for Cloudflare Pages
 
 The header and footer are copied into every HTML file (there's no build step). When you change the nav, footer or language switcher, change all 11 pages.
@@ -39,7 +39,7 @@ Set these environment variables in the Cloudflare Pages project (Settings > Vari
 |----------|------------|
 | `RESEND_API_KEY` | API key from Resend (store it as a secret) |
 | `CONTACT_TO` | email address that receives the bookings |
-| `CONTACT_FROM` | sender, on a domain verified in Resend, e.g. `Vignaharta <bookings@vignaharta.org>` |
+| `CONTACT_FROM` | sender, on a domain verified in Resend, e.g. `Vighnharta <bookings@vignaharta.org>` |
 
 If any of them is missing, the function returns an error and the form tells the visitor something went wrong, so no booking gets silently lost.
 

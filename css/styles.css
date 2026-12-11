@@ -63,6 +63,7 @@ p{margin:0}
 html{scroll-padding-top:96px}
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:22px;max-width:1360px}
 .brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ivory)}
+.brand img{display:block;height:48px;width:auto}
 .brand-name{display:flex;flex-direction:column;line-height:1.15}
 .brand-name b{font:600 23px var(--sans);letter-spacing:.14em}
 .brand-name span{font-family:'Tiro Devanagari Hindi',serif;color:var(--gold);font-size:16px}
@@ -90,7 +91,6 @@ html{scroll-padding-top:96px}
 .pills{display:flex;flex-wrap:wrap;gap:12px}
 .pill{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;border:1px solid rgba(231,201,130,.4);color:var(--ivory);text-decoration:none;font-size:17px;transition:border-color .2s,background .2s}
 .pill:hover{border-color:var(--gold);background:rgba(231,201,130,.1);color:#fff}
-.quick{display:flex;flex-direction:column;gap:14px;padding-top:28px;border-top:1px solid var(--line)}
 
 /* orrery */
 .orrery{position:relative;width:min(720px,100%);aspect-ratio:1;margin:0 auto;--s:clamp(38px,7vw,54px)}
@@ -125,7 +125,6 @@ html{scroll-padding-top:96px}
 
 /* cards */
 .grid{display:grid;gap:32px}
-.g3{grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr))}
 .g4{grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
 .g2{grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr))}
 .card{display:flex;flex-direction:column;gap:16px;padding:40px;border-radius:24px;border:1px solid var(--line);background:rgba(20,17,58,.7);text-decoration:none;color:var(--ivory);transition:transform .35s,border-color .35s,background .35s}
@@ -144,14 +143,6 @@ html{scroll-padding-top:96px}
 .thumb svg{width:78%}
 .kind{font:600 13px var(--sans);letter-spacing:.14em;color:var(--mist)}
 .price-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;border-top:1px solid rgba(231,201,130,.2);margin-top:auto}
-.opt{padding:44px 40px;border-radius:26px;border:1px solid var(--line);background:rgba(20,17,58,.7);display:flex;flex-direction:column;gap:18px}
-.opt.featured{border-color:var(--gold);background:rgba(32,27,84,.9)}
-.opt .tag{min-height:20px;font:600 14px var(--sans);letter-spacing:.14em;color:var(--accent)}
-.opt .meta{padding-top:18px;border-top:1px solid var(--line);color:var(--ivory)}
-.opt p{flex-grow:1;color:var(--text)}
-.chips{display:flex;flex-wrap:wrap;gap:16px;list-style:none;margin:0;padding:0}
-.chips li,.chips a{padding:14px 28px;border-radius:999px;border:1px solid rgba(231,201,130,.4);font:italic 400 25px/1.25 var(--serif);color:var(--ivory);text-decoration:none}
-.chips a:hover{border-color:var(--gold);color:#fff}
 .filter{display:flex;flex-wrap:wrap;gap:12px}
 .filter button{min-height:48px;padding:0 24px;border-radius:999px;border:1px solid rgba(231,201,130,.4);background:transparent;color:var(--ivory);font:400 17px var(--sans);cursor:pointer}
 .filter button{transition:border-color .2s,background .2s}
@@ -207,16 +198,21 @@ input::placeholder,textarea::placeholder{color:#a69fbd}
 .fgrid a,.fgrid span{display:block;padding:8px 0;color:#d9d2ea;text-decoration:none;font-size:17px}
 .fgrid a:hover{color:var(--gold)}
 .fgrid .tagline{font:italic 400 24px/1.4 var(--serif);color:var(--gold);margin:16px 0}
+.fbrand img{display:block;height:56px;width:auto}
+.fbrand b{display:block;margin-top:16px;font:600 23px var(--sans);letter-spacing:.14em;color:var(--ivory)}
+.fgrid .motto{font-size:17px;color:var(--ivory)}
 .fine{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;padding-top:32px;border-top:1px solid rgba(231,201,130,.2);font-size:15px;line-height:1.7}
 .fine p{max-width:640px}
 
 .pagehead{padding:32px 0 96px;max-width:780px;display:flex;flex-direction:column;gap:26px}
-.big-deva{font:400 clamp(80px,12vw,168px)/1.15 'Tiro Devanagari Hindi',serif;color:var(--gold);text-align:center}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
 /* language bar */
 .topbar{position:relative;z-index:31;border-bottom:1px solid rgba(231,201,130,.15);color:var(--mist)}
 .topbar .wrap{display:flex;justify-content:flex-end;align-items:center;gap:12px;padding-block:8px;max-width:1360px}
+.top-phone{margin-right:auto;display:inline-flex;align-items:center;gap:8px;min-height:40px;color:var(--ivory);text-decoration:none;font-size:16px;letter-spacing:.02em}
+.top-phone svg{color:var(--gold)}
+@media (hover:hover){.top-phone:hover{color:var(--gold)}}
 .lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:rgba(20,17,58,.6)}
 .lang button{min-height:40px;padding:0 18px;border:0;border-radius:999px;background:transparent;color:var(--ivory);font:500 16px var(--sans);cursor:pointer}
 .lang button:hover{background:rgba(231,201,130,.14)}
@@ -229,9 +225,9 @@ html:lang(hi) body,html:lang(mr) body{line-height:1.95}
 html:lang(hi) h1,html:lang(mr) h1{font-size:clamp(40px,5.2vw,76px);line-height:1.3}
 html:lang(hi) h2,html:lang(mr) h2{font-size:clamp(32px,4vw,52px);line-height:1.3}
 html:lang(hi) h3,html:lang(mr) h3{line-height:1.35}
-html:lang(hi) em,html:lang(mr) em,html:lang(hi) .chips li,html:lang(mr) .chips li,html:lang(hi) blockquote,html:lang(mr) blockquote{font-style:normal}
+html:lang(hi) em,html:lang(mr) em,html:lang(hi) blockquote,html:lang(mr) blockquote{font-style:normal}
 html:lang(hi) *,html:lang(mr) *{letter-spacing:0!important;text-transform:none!important}
-html:lang(hi) .brand-name b,html:lang(mr) .brand-name b{letter-spacing:.14em!important}
+html:lang(hi) .brand-name b,html:lang(mr) .brand-name b,html:lang(hi) .fbrand b,html:lang(mr) .fbrand b{letter-spacing:.14em!important}
 html:lang(hi) .eyebrow,html:lang(mr) .eyebrow{font-size:17px}
 
 /* --- v3 additions --- */
@@ -241,19 +237,12 @@ html:lang(hi) .eyebrow,html:lang(mr) .eyebrow{font-size:17px}
 .crumbs a{color:var(--mist);text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(189,182,211,.4)}
 .crumbs a:hover{color:var(--gold)}
 .crumbs [aria-current]{color:var(--ivory)}
-.trust{padding-block:8px 24px}
-.trust ul{list-style:none;margin:0;padding:28px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:28px 32px;border:1px solid var(--line);border-radius:24px;background:rgba(20,17,58,.6)}
-.trust li{display:flex;gap:16px;align-items:flex-start;color:var(--gold)}
-.trust li svg{flex:none;margin-top:3px}
-.trust b{display:block;font:600 18px var(--sans);color:var(--ivory);margin-bottom:4px}
-.trust span{display:block;font-size:16px;line-height:1.6;color:var(--mist)}
 .legalpage{max-width:780px;padding-block:56px 120px}
 .legalpage h1{margin-block:12px 8px}
 .legalpage h2{font-size:clamp(24px,2.6vw,30px);margin:44px 0 10px}
 .legalpage p{line-height:1.85;color:var(--ivory);opacity:.92}
 .legal{display:flex;gap:8px 24px;flex-wrap:wrap}
 .legal a{color:var(--mist);text-decoration:underline;text-underline-offset:4px}
-.langrow{display:flex;justify-content:flex-start;padding-bottom:28px}
 .fab{position:fixed;right:20px;z-index:40;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.4);transition:transform .2s,opacity .2s}
 @media (hover:hover){.fab:hover{transform:translateY(-2px)}}
 .fab[hidden]{display:none}
@@ -304,3 +293,10 @@ html:lang(hi) .eyebrow,html:lang(mr) .eyebrow{font-size:17px}
 @media (min-width:1360px){
   body[data-page="index"] .hero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:start}
 }
+
+/* logo and contact additions */
+.logo-plate{width:min(420px,100%);margin:auto;padding:clamp(16px,3vw,28px);border-radius:28px;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.logo-plate img{display:block;width:100%;height:auto}
+.tel-big{font:500 clamp(26px,3vw,32px) var(--serif);color:var(--gold);text-decoration:none}
+@media (hover:hover){.tel-big:hover{color:var(--gold-hi)}}
+.bizcard{display:block;width:100%;height:auto;border-radius:14px;margin-top:8px;box-shadow:0 12px 36px rgba(0,0,0,.4)}

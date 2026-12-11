@@ -98,7 +98,7 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
   const io = new IntersectionObserver((entries) => {
     entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
   }, { rootMargin: '0px 0px -8% 0px' });
-  document.querySelectorAll('main .section .head, main .card, main .opt, main .stack > .step-n, main .trust ul, main .panel').forEach((el) => {
+  document.querySelectorAll('main .section .head, main .card, main .stack > .step-n, main .panel').forEach((el) => {
     if (el.getBoundingClientRect().top > window.innerHeight) { el.classList.add('reveal'); io.observe(el); }
   });
 }

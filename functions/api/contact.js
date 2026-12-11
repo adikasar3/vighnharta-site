@@ -2,14 +2,16 @@
 // env vars (set in the Pages project settings, or .dev.vars locally):
 //   RESEND_API_KEY  key from resend.com
 //   CONTACT_TO      where bookings get sent
-//   CONTACT_FROM    sender on a domain verified in Resend, e.g. "Vignaharta <bookings@vignaharta.org>"
+//   CONTACT_FROM    sender on a domain verified in Resend, e.g. "Vighnharta <bookings@vignaharta.org>"
 
 // keep in sync with the <select> options in contact.html
 const SERVICES = [
-  'Astrology reading',
   'Numerology reading',
+  'Astrology reading',
+  'Kundali matching',
   'Vastu consultation',
   'Reiki session',
+  'Tarot card reading',
   'Gems and crystals',
   'Not sure yet',
 ];
