@@ -1,0 +1,7 @@
+HANDOFF.md
+CLAUDE.md
+.claude/
+.DS_Store
+node_modules/
+.wrangler/
+.dev.vars
