@@ -57,6 +57,8 @@ If the service options in the form change, update the `SERVICES` list at the top
 
 Images under `/img` are cached for 30 days. If you replace one, give it a new file name.
 
+The pages load `css/styles.css?v=2`, `js/main.js?v=2` and `js/i18n.js?v=2`. Browsers already check for a newer copy of these on every visit, but if a change ever looks stuck, raise the number in every page.
+
 ## Languages
 The English / हिन्दी / मराठी buttons are in the top bar. Translations live in `js/i18n.js` (English text -> [Hindi, Marathi]), looked up by the exact English text. Any new text you add to a page has to be added there too, or it stays English. The choice is remembered, and `?lang=hi` or `?lang=mr` on a URL opens a page in that language.
 
