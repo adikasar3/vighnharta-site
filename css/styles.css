@@ -71,6 +71,11 @@ html{scroll-padding-top:96px}
   .nav.open{display:flex}
   .nav a.link{padding:14px 0;border-bottom:1px solid rgba(231,201,130,.15)}
   .nav .btn{margin-top:16px}
+  /* only lock the page while the menu is actually showing */
+  body.menu-open{overflow:hidden}
+  /* page is locked, so the menu scrolls itself on short screens. the dock would cover its last links */
+  .nav{max-height:calc(100vh - 160px);max-height:calc(100dvh - 160px);overflow-y:auto;overscroll-behavior:contain}
+  body.menu-open .dock{display:none}
 }
 
 /* hero */
