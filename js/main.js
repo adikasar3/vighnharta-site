@@ -19,28 +19,31 @@ filterBtns.forEach((btn) => {
   });
 });
 
-// Booking form (contact.html)
-// Set FORM_ENDPOINT to your Cloudflare Pages Function or form service, e.g. '/api/contact'.
-// While it is empty the form runs in demo mode: it shows the thank-you message and sends nothing.
-const FORM_ENDPOINT = '';
+// Booking form (contact.html), posts to the Pages Function in functions/api/contact.js
+const FORM_ENDPOINT = '/api/contact';
 const form = document.querySelector('#booking-form');
 if (form) {
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const data = Object.fromEntries(new FormData(form).entries());
     const err = document.querySelector('#form-error');
+    const done = document.querySelector('#form-success');
+    const btn = form.querySelector('button[type="submit"]');
     err.hidden = true;
+    btn.disabled = true;
+    btn.setAttribute('aria-busy', 'true');
     try {
-      if (FORM_ENDPOINT) {
-        const res = await fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
-        if (!res.ok) throw new Error('Request failed: ' + res.status);
-      } else {
-        console.info('Demo mode, booking not sent:', data);
-      }
+      const res = await fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+      if (!res.ok) throw new Error('Request failed: ' + res.status);
       form.hidden = true;
-      document.querySelector('#form-success').hidden = false;
+      done.hidden = false;
+      done.focus();
     } catch (_) {
+      // form is left as is so nothing they typed gets lost
       err.hidden = false;
+    } finally {
+      btn.disabled = false;
+      btn.removeAttribute('aria-busy');
     }
   });
 }

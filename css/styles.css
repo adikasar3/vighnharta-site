@@ -257,3 +257,7 @@ html:lang(hi) .eyebrow,html:lang(mr) .eyebrow{font-size:17px}
   .site-header.scrolled .wrap{padding-block:10px}
 }
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.progress{display:none}}
+.btn[disabled]{opacity:.6;cursor:not-allowed;transform:none;box-shadow:none}
+.btn[aria-busy="true"]{cursor:progress}
+/* honeypot, kept off screen instead of display:none since some bots skip hidden fields */
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
